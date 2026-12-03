@@ -33,8 +33,5 @@ CSV or XLS input requires `customerID` plus all training feature columns, withou
 
 Output: `customerID,churn_probability,predicted_churn`.
 
-## Failure behavior and privacy
-Fail closed: invalid files or unavailable model raise a clear error, produce no new scoring output, and log failure to caller; do not silently guess churn probabilities. No customer names, addresses, or phone numbers are used. Treat IDs as sensitive operational identifiers; protect exports and restrict retention.
 
-## Publication and LMS submission
-Publish this repository to a **public** GitHub/GitLab repository, then replace the repository-publication notice in the accompanying PDF with the actual clickable URL on the title page and Section 6. Submit **only the PDF** via LMS; the ZIP is a handoff artifact for publishing the code, not an LMS upload.
+
