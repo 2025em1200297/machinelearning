@@ -1,0 +1,100 @@
+{
+  "dataset_rows": 7043,
+  "train_rows": 4225,
+  "validation_rows": 1409,
+  "test_rows": 1409,
+  "overall_churn_rate": 0.2653698707936959,
+  "train_churn_rate": 0.26532544378698225,
+  "validation_churn_rate": 0.2654364797728886,
+  "test_churn_rate": 0.2654364797728886,
+  "missing_totalcharges": 11,
+  "split_strategy": "Stratified random 60/20/20; no event timestamp available; temporal leakage cannot be audited.",
+  "selected_threshold": 0.6199999999999999,
+  "threshold_selection": "Maximum validation F1-macro on grid 0.20 to 0.80 (step 0.02)",
+  "validation_model": {
+    "pr_auc_average_precision": 0.6424141899636456,
+    "recall_at_precision_0_70": 0.44385026737967914,
+    "f1_macro": 0.7395264049675814,
+    "precision_churn": 0.581447963800905,
+    "recall_churn": 0.6871657754010695,
+    "accuracy_context_only": 0.7856635911994322,
+    "confusion_matrix_tn_fp_fn_tp": [
+      850,
+      185,
+      117,
+      257
+    ]
+  },
+  "test_model": {
+    "pr_auc_average_precision": 0.6331710424354436,
+    "recall_at_precision_0_70": 0.4304812834224599,
+    "f1_macro": 0.7283427181404567,
+    "precision_churn": 0.5565031982942431,
+    "recall_churn": 0.6978609625668449,
+    "accuracy_context_only": 0.7721788502484032,
+    "confusion_matrix_tn_fp_fn_tp": [
+      827,
+      208,
+      113,
+      261
+    ]
+  },
+  "test_baseline": {
+    "pr_auc_average_precision": 0.2654364797728886,
+    "recall_at_precision_0_70": 0.0,
+    "f1_macro": 0.4234860883797054,
+    "precision_churn": 0.0,
+    "recall_churn": 0.0,
+    "accuracy_context_only": 0.7345635202271115,
+    "confusion_matrix_tn_fp_fn_tp": [
+      1035,
+      0,
+      374,
+      0
+    ]
+  },
+  "input_columns": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "numeric_columns": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "categorical_columns": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ]
+}

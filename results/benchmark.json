@@ -1,0 +1,7 @@
+{
+  "records_per_run": 1409,
+  "runs": 10,
+  "elapsed_seconds_p50": 0.08285508299999833,
+  "elapsed_seconds_p95": 0.761912207799999,
+  "throughput_records_per_second_median": 17005.929227599667
+}
